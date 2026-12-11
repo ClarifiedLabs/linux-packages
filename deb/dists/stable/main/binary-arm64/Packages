@@ -1,48 +1,48 @@
 Package: harness
-Version: 0.5.69
+Version: 0.5.70
 Architecture: arm64
 Maintainer: Clarified Labs <opensource@clarifiedlabs.com>
 Installed-Size: 16876
 Homepage: https://github.com/ClarifiedLabs/harness
 Priority: optional
 Section: utils
-Filename: pool/main/h/harness/harness_0.5.69_arm64.deb
-Size: 5752302
-SHA256: 7e6b692fd8482cb5305fb094565d4297ed14f255f12a8585693c1482f374bfe4
-SHA1: 34aa349da506ccd290275cf901375de629cfe35f
-MD5sum: 9fdf38a37ba3a26e7da255192a31a71f
+Filename: pool/main/h/harness/harness_0.5.70_arm64.deb
+Size: 5755046
+SHA256: 9bc8b53de977ac95319fbb9e6727399c0729c82e99fa8b42fb9863f68be5d55a
+SHA1: 762fca6a99ef979c81c921e720feba7b8bfbf6f9
+MD5sum: 1150bc13b64794c76127635b764c5d09
 Description: Tool-using LLM harness CLI
  Harness is a terminal-first CLI for running a provider-neutral, tool-using LLM loop over local files, shell commands, web fetches, and git.
 
 Package: harness-mcp-proxy
-Version: 0.5.69
+Version: 0.5.70
 Architecture: arm64
 Maintainer: Clarified Labs <opensource@clarifiedlabs.com>
 Installed-Size: 7532
 Homepage: https://github.com/ClarifiedLabs/harness
 Priority: optional
 Section: utils
-Filename: pool/main/h/harness-mcp-proxy/harness-mcp-proxy_0.5.69_arm64.deb
-Size: 2593722
-SHA256: 233fac89845e73ccdc6197806a19d7b70cc6ad57baa405c470f0cf01f0fe837f
-SHA1: acd258a6f49d3c339ce985127c246cc3daef2412
-MD5sum: 46b45c410a4a37341af0dccd52ae4769
+Filename: pool/main/h/harness-mcp-proxy/harness-mcp-proxy_0.5.70_arm64.deb
+Size: 2593768
+SHA256: ce5f222f9835eef3b0071f73604e29ad2b42094e194d0634cac64f77559e1ec8
+SHA1: 8f284aa5d2c0696b483eda4a49ac8cd2f5a77ef4
+MD5sum: b405c63fcb030d654dc3575efe42432c
 Description: MCP proxy for harness
  The harness MCP proxy supervises configured MCP servers and exposes their merged tool surface over HTTP or stdio.
 
 Package: harness-model-proxy
-Version: 0.5.69
+Version: 0.5.70
 Architecture: arm64
 Maintainer: Clarified Labs <opensource@clarifiedlabs.com>
-Installed-Size: 19564
+Installed-Size: 19820
 Homepage: https://github.com/ClarifiedLabs/harness
 Priority: optional
 Section: utils
-Filename: pool/main/h/harness-model-proxy/harness-model-proxy_0.5.69_arm64.deb
-Size: 4562030
-SHA256: 37cce9413879a90b33ddd78704a32c455e0874fa9c89d7e5f31c1975fe66cd00
-SHA1: eaf7d6ae272e22e251ede11071ae86d7fa5f57ee
-MD5sum: ad1f19076b05d637eeb89c9f53010938
+Filename: pool/main/h/harness-model-proxy/harness-model-proxy_0.5.70_arm64.deb
+Size: 4564062
+SHA256: 30a68b05b436e83565d12ef694273f4b6cf73b9489274f0b91b746e136f89ea8
+SHA1: 0505729a3475cc53816cf9b18044ecb9acd67ace
+MD5sum: 660997be4d774377edb07619b4e184e2
 Description: Provider and model proxy for harness
  The harness model proxy owns provider configuration, API keys, model catalog metadata, and concrete provider calls.
 
